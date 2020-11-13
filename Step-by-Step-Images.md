@@ -12,9 +12,11 @@
 
 ![step7](https://user-images.githubusercontent.com/28861537/99010414-49268180-254a-11eb-9a84-90e12fb3c24e.png)
 
-# RESTART HOME ASSISTANT
+![step7b](https://user-images.githubusercontent.com/28861537/99012203-1c746900-254e-11eb-9567-16459325a653.png)
 
-![step8](https://user-images.githubusercontent.com/28861537/99010415-49268180-254a-11eb-9cfd-07813ac24dec.png)
+![step7c](https://user-images.githubusercontent.com/28861537/99012205-1d0cff80-254e-11eb-82fc-063e9024366d.png)
+
+![step8](https://user-images.githubusercontent.com/28861537/99012206-1d0cff80-254e-11eb-814b-4c895e7838ff.png)
 
 ![step9](https://user-images.githubusercontent.com/28861537/99010416-49bf1800-254a-11eb-9523-6d42ffae2b06.png)
 
