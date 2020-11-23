@@ -36,11 +36,18 @@ title yzledfx
 call "E:\Program Files (x86)\LedFx\LedFx\LedFx.exe"
 ```
 
-## Stop LedFx
+## Stop LedFx Conda
 
 [ledfx-stop.bat](https://raw.githubusercontent.com/YeonV/ledfxrm/main/docs/ledfx-stop.bat)
 
 ```
 @echo off
 taskkill /FI "WINDOWTITLE eq yzledfx"
+```
+
+## Stop LedFx exe
+
+```
+@echo off
+taskkill /FI "WINDOWTITLE eq LedFx"
 ```
