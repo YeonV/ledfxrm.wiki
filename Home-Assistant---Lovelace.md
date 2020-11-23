@@ -6,5 +6,5 @@
   - custom:multiple-entity-row
   - custom:light-entity-card
 - Add new manual Card:
-  - [with styles](https://github.com/YeonV/ledfxrm/blob/main/docs/lovelace-ui.yaml) (NO ui-config possible): 
-  - [without styles](https://github.com/YeonV/ledfxrm/blob/main/docs/lovelace-styled.yaml) (ui-config possible): 
+  - [with styles](https://raw.githubusercontent.com/YeonV/ledfxrm/main/docs/lovelace-ui.yaml) (NO ui-config possible): 
+  - [without styles](https://raw.githubusercontent.com/YeonV/ledfxrm/main/docs/lovelace-styled.yaml) (ui-config possible): 
